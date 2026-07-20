@@ -6,7 +6,10 @@
     {
       "Name": "toy-bids-app",
       "Version": "0.1.0",
-      "Container": "sha256:04dd9db59be1363229f1f26f4088065fc2c0d208ef3c21cbe7d46c0148ce0d59"
+      "Container": {
+        "Type": "singularity",
+        "Tag": "sha256:04dd9db59be1363229f1f26f4088065fc2c0d208ef3c21cbe7d46c0148ce0d59"
+      }
     }
   ],
   "SourceDatasets": [

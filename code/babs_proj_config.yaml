@@ -1,0 +1,21 @@
+processing_level: 'subject'
+queue: 'slurm'
+
+# input dataset's name(s)
+input_datasets:
+
+  raw:
+    origin_url: 'https://github.com/con/STAMPED-dl_morphometrics_biases-studies-toy-sourcedata-raw'
+    path_in_babs: 'sourcedata/raw'
+    unzipped_path_containing_subject_dirs: 'sourcedata/raw'
+    is_zipped: false
+
+
+# container ds:
+container:
+  name: 'toy-bids-app'
+  path_in: '/home/f008q9c_dartmouth_edu/STAMPED-dl_morphometrics_biases/envs/containers/accepted'
+
+container_images:
+
+  - 'containers/.datalad/environments/toy-bids-app/image'

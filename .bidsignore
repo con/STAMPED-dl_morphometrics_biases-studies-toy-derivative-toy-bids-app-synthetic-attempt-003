@@ -2,6 +2,7 @@
 # BABS operational evidence remains inside the attempt dataset but is not BIDS payload.
 code/
 containers/
+containers
 sourcedata/
 logs/
 CHANGELOG.md

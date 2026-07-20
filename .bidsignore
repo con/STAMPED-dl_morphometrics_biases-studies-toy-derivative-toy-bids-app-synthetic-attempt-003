@@ -1,0 +1,9 @@
+# Reviewed BABS direct-layout exception, Phase 3 toy campaign (2026-07-20).
+# BABS operational evidence remains inside the attempt dataset but is not BIDS payload.
+/code/
+/containers/
+/sourcedata/
+/logs/
+/CHANGELOG.md
+/sub-*_toy-bids-app-*.zip
+/toy-bids-app.txt

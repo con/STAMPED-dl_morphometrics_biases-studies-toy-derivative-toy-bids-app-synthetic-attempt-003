@@ -46,7 +46,10 @@ def main() -> int:
     (root / "dataset_description.json").write_text(
         json.dumps(description, indent=2) + "\n", encoding="utf-8"
     )
-    (root / "README").write_text(
+    legacy_readme = root / "README"
+    if legacy_readme.exists() or legacy_readme.is_symlink():
+        legacy_readme.unlink()
+    (root / "README.md").write_text(
         "STAMPED synthetic toy BABS derivative\n\n"
         "This public pilot output contains no human data. The scientific payload is "
         "toy-bids-app.txt; BABS code, archive, logs, container registration, and hidden "

@@ -1,4 +1,7 @@
 * annex.backend=MD5E
+dataset_description.json annex.largefiles=nothing
+README.md annex.largefiles=nothing
+.bidsignore annex.largefiles=nothing
 **/.git* annex.largefiles=nothing
 CHANGELOG.md annex.largefiles=nothing
 README.md annex.largefiles=nothing

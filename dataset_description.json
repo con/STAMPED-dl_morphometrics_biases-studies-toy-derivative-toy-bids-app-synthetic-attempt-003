@@ -1,1 +1,18 @@
-.git/annex/objects/MW/Zm/MD5E-s498--3b6c901d87127661fed433085d7f0b77.json/MD5E-s498--3b6c901d87127661fed433085d7f0b77.json
+{
+  "Name": "STAMPED Toy BIDS App Synthetic Derivative",
+  "BIDSVersion": "1.11.1",
+  "DatasetType": "derivative",
+  "GeneratedBy": [
+    {
+      "Name": "toy-bids-app",
+      "Version": "0.1.0",
+      "Container": "sha256:04dd9db59be1363229f1f26f4088065fc2c0d208ef3c21cbe7d46c0148ce0d59"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://github.com/con/STAMPED-dl_morphometrics_biases-studies-toy-sourcedata-raw",
+      "Version": "97ed4a843219fd8c30ec149b8c43fc13ec0c23da"
+    }
+  ]
+}

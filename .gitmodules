@@ -1,0 +1,5 @@
+[submodule "sourcedata/raw"]
+	path = sourcedata/raw
+	url = https://github.com/con/STAMPED-dl_morphometrics_biases-studies-toy-sourcedata-raw
+	datalad-id = 787b9dfe-8399-46a2-bdb9-5230a949e88a
+	datalad-url = https://github.com/con/STAMPED-dl_morphometrics_biases-studies-toy-sourcedata-raw

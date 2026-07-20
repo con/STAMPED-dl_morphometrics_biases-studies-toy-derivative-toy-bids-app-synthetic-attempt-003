@@ -3,3 +3,8 @@
 	url = https://github.com/con/STAMPED-dl_morphometrics_biases-studies-toy-sourcedata-raw
 	datalad-id = 787b9dfe-8399-46a2-bdb9-5230a949e88a
 	datalad-url = https://github.com/con/STAMPED-dl_morphometrics_biases-studies-toy-sourcedata-raw
+[submodule "containers"]
+	path = containers
+	url = /home/f008q9c_dartmouth_edu/STAMPED-dl_morphometrics_biases/envs/containers/accepted
+	datalad-id = 8320f911-d110-4c82-b95b-285244cbae13
+	datalad-url = /home/f008q9c_dartmouth_edu/STAMPED-dl_morphometrics_biases/envs/containers/accepted

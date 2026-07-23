@@ -14,7 +14,7 @@
   ],
   "SourceDatasets": [
     {
-      "URL": "https://github.com/con/STAMPED-dl_morphometrics_biases-studies-toy-sourcedata-raw",
+      "URL": "https://github.com/STAMPED-dl-morphometrics-biases/STAMPED-dl_morphometrics_biases-studies-toy-sourcedata-raw",
       "Version": "97ed4a843219fd8c30ec149b8c43fc13ec0c23da"
     }
   ]

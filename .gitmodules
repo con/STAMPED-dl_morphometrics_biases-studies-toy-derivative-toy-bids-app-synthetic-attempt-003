@@ -1,10 +1,10 @@
 [submodule "sourcedata/raw"]
 	path = sourcedata/raw
-	url = https://github.com/con/STAMPED-dl_morphometrics_biases-studies-toy-sourcedata-raw
+	url = https://github.com/STAMPED-dl-morphometrics-biases/STAMPED-dl_morphometrics_biases-studies-toy-sourcedata-raw
 	datalad-id = 787b9dfe-8399-46a2-bdb9-5230a949e88a
-	datalad-url = https://github.com/con/STAMPED-dl_morphometrics_biases-studies-toy-sourcedata-raw
+	datalad-url = https://github.com/STAMPED-dl-morphometrics-biases/STAMPED-dl_morphometrics_biases-studies-toy-sourcedata-raw
 [submodule "containers"]
 	path = containers
-	url = https://github.com/con/STAMPED-dl_morphometrics_biases-accepted-containers.git
+	url = https://github.com/STAMPED-dl-morphometrics-biases/STAMPED-dl_morphometrics_biases-accepted-containers.git
 	datalad-id = 8320f911-d110-4c82-b95b-285244cbae13
-	datalad-url = https://github.com/con/STAMPED-dl_morphometrics_biases-accepted-containers.git
+	datalad-url = https://github.com/STAMPED-dl-morphometrics-biases/STAMPED-dl_morphometrics_biases-accepted-containers.git

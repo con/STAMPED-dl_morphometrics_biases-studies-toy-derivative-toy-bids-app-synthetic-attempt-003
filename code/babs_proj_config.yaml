@@ -5,7 +5,7 @@ queue: 'slurm'
 input_datasets:
 
   raw:
-    origin_url: 'https://github.com/con/STAMPED-dl_morphometrics_biases-studies-toy-sourcedata-raw'
+    origin_url: 'https://github.com/STAMPED-dl-morphometrics-biases/STAMPED-dl_morphometrics_biases-studies-toy-sourcedata-raw'
     path_in_babs: 'sourcedata/raw'
     unzipped_path_containing_subject_dirs: 'sourcedata/raw'
     is_zipped: false
